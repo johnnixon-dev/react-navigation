@@ -106,7 +106,7 @@ it('handles order back action', () => {
   });
 });
 
-it('handles order back action', () => {
+it('handles initialRoute back action', () => {
   const router = TabRouter({ backBehavior: 'initialRoute' });
 
   expect(
