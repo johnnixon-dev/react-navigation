@@ -118,6 +118,7 @@ export default function NativeStackScreen({
   React.useLayoutEffect(() => {
     navigation.setOptions({
       headerShown: false,
+      gestureEnabled: false,
     });
   }, [navigation]);
 
